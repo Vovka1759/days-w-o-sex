@@ -2,3 +2,7 @@
 node_modules/
 *.key
 deploy.env
+service.js
+daemon/
+*.log
+restart-service.vbs

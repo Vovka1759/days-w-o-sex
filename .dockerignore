@@ -1,0 +1,10 @@
+node_modules
+.git
+.env
+daemon
+*.log
+service.js
+restart-service.vbs
+deploy.env
+deploy.sh
+*.tar
